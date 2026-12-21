@@ -1,0 +1,86 @@
+
+{
+"name": "Tachiyomi: CopyManga",
+"pkg": "eu.kanade.tachiyomi.extension.zh.copymanga",
+"apk": "tachiyomi-zh.copymanga-v1.6.90.apk",
+"lang": "zh",
+"code": 90,
+"version": "1.6.90",
+"nsfw": 1,
+"sources": [
+    {
+    "id": "6696312508930833206",
+    "lang": "zh",
+    "name": "拷贝漫画",
+    "baseUrl": "https://www.copy5000.com"
+    }
+]
+}
+{
+"name": "Tachiyomi: VomicMHPlus",
+"pkg": "eu.kanade.tachiyomi.extension.zh.vomicmh",
+"apk": "tachiyomi-zh.vomicmh-v1.6.5.apk",
+"lang": "zh",
+"code": 5,
+"version": "1.6.5",
+"nsfw": 0,
+"sources": [
+    {
+    "id": "3001986353",
+    "lang": "zh",
+    "name": "vomic漫+",
+    "baseUrl": "https://vomicmh.com/"
+    }
+]
+}
+{
+"name": "Tachiyomi: BaoziManhuaPlus",
+"pkg": "eu.kanade.tachiyomi.extension.zh.baozimanhuaplus",
+"apk": "tachiyomi-zh.baozimanhuaplus-v1.6.9.apk",
+"lang": "zh",
+"code": 9,
+"version": "1.6.9",
+"nsfw": 0,
+"sources": [
+    {
+    "id": "4654438345013653772",
+    "lang": "zh",
+    "name": "包子漫画+",
+    "baseUrl": "https://tw.webmota.com/"
+    }
+]
+}
+{
+"name": "Tachiyomi: ManwaYuPlus",
+"pkg": "eu.kanade.tachiyomi.extension.zh.manwayuplus",
+"apk": "tachiyomi-zh.manwayuplus-v1.6.12.apk",
+"lang": "zh",
+"code": 12,
+"version": "1.6.12",
+"nsfw": 1,
+"sources": [
+    {
+    "id": "1506592945012434101",
+    "lang": "zh",
+    "name": "漫蛙2+",
+    "baseUrl": "https://manwari.cc/"
+    }
+]
+}
+{
+"name": "Tachiyomi: HipManga",
+"pkg": "eu.kanade.tachiyomi.extension.zh.hipmh",
+"lang": "zh",
+"nsfw": 1,
+"sources": [
+    {
+    "id": "10879178251255350",
+    "lang": "zh",
+    "name": "嬉皮漫畫",
+    "baseUrl": "https://m.hipmh.com"
+    }
+],
+"apk": "tachiyomi-zh.hipmh-v1.6.3.apk",
+"code": 3,
+"version": "1.6.3"
+}
