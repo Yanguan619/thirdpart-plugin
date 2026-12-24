@@ -12,9 +12,12 @@ vbz 应用的插件仓库与插件源码。仓库索引入口为 `index.jsonl`�
 
 - `index.jsonl` — 插件索引，逐行一条：
   - `kind=mihon_apk`：受限 Mihon 扩展 APK（`apk`、`sha256`、`size`、`signerSha256`、`className`、`extensionId` 等）。
-  - `kind=builtin`：自研/内置插件的只读目录元数据（无可下载包）。
+  - `kind=vbz_plugin`：自有动态插件包（`file` / `.vbzplugin`、`sha256`、`size`、`code`、`provider`、`entrySourceId`、`sourceIds` 等）。包内只允许 `manifest.json` 与连续的 `classes*.dex`，应用通过内存类加载运行，不安装 APK。
+  - `kind=legado_json`：Legado 社区书源 JSON（`file`、`sha256`、`size`、`code` 等，JSON 可为书源数组或单对象），应用以独立 JS 规则引擎执行并限制域名白名单。
+  - `kind=builtin`：自研/内置插件的只读目录元数据（无可下载包；当前仅 `douyin`、`legado_community`、`wasm_plugins` 三项尚未打包为 `.vbzplugin`）。
 - `index.jsonl.sig` — `index.jsonl` 原始字节的 P-256 ECDSA 签名信封。
 - `tachiyomi-*.apk` — `kind=mihon_apk` 条目对应的扩展 APK。
+- `*.vbzplugin` — `kind=vbz_plugin` 条目对应的自有动态插件包。
 - `plugins/` — 自研/内置插件源码（Kotlin），按插件/来源分目录：
 
 | 目录 | 插件 / 来源 ID | 说明 |
