@@ -1,86 +1,21 @@
-
-{
-"name": "Tachiyomi: CopyManga",
-"pkg": "eu.kanade.tachiyomi.extension.zh.copymanga",
-"apk": "tachiyomi-zh.copymanga-v1.6.90.apk",
-"lang": "zh",
-"code": 90,
-"version": "1.6.90",
-"nsfw": 1,
-"sources": [
-    {
-    "id": "6696312508930833206",
-    "lang": "zh",
-    "name": "拷贝漫画",
-    "baseUrl": "https://www.copy5000.com"
-    }
-]
-}
-{
-"name": "Tachiyomi: VomicMHPlus",
-"pkg": "eu.kanade.tachiyomi.extension.zh.vomicmh",
-"apk": "tachiyomi-zh.vomicmh-v1.6.5.apk",
-"lang": "zh",
-"code": 5,
-"version": "1.6.5",
-"nsfw": 0,
-"sources": [
-    {
-    "id": "3001986353",
-    "lang": "zh",
-    "name": "vomic漫+",
-    "baseUrl": "https://vomicmh.com/"
-    }
-]
-}
-{
-"name": "Tachiyomi: BaoziManhuaPlus",
-"pkg": "eu.kanade.tachiyomi.extension.zh.baozimanhuaplus",
-"apk": "tachiyomi-zh.baozimanhuaplus-v1.6.9.apk",
-"lang": "zh",
-"code": 9,
-"version": "1.6.9",
-"nsfw": 0,
-"sources": [
-    {
-    "id": "4654438345013653772",
-    "lang": "zh",
-    "name": "包子漫画+",
-    "baseUrl": "https://tw.webmota.com/"
-    }
-]
-}
-{
-"name": "Tachiyomi: ManwaYuPlus",
-"pkg": "eu.kanade.tachiyomi.extension.zh.manwayuplus",
-"apk": "tachiyomi-zh.manwayuplus-v1.6.12.apk",
-"lang": "zh",
-"code": 12,
-"version": "1.6.12",
-"nsfw": 1,
-"sources": [
-    {
-    "id": "1506592945012434101",
-    "lang": "zh",
-    "name": "漫蛙2+",
-    "baseUrl": "https://manwari.cc/"
-    }
-]
-}
-{
-"name": "Tachiyomi: HipManga",
-"pkg": "eu.kanade.tachiyomi.extension.zh.hipmh",
-"lang": "zh",
-"nsfw": 1,
-"sources": [
-    {
-    "id": "10879178251255350",
-    "lang": "zh",
-    "name": "嬉皮漫畫",
-    "baseUrl": "https://m.hipmh.com"
-    }
-],
-"apk": "tachiyomi-zh.hipmh-v1.6.3.apk",
-"code": 3,
-"version": "1.6.3"
-}
+{"kind":"mihon_apk","id":"copymanga","name":"Tachiyomi: CopyManga","pkg":"eu.kanade.tachiyomi.extension.zh.copymanga","className":"eu.kanade.tachiyomi.extension.zh.copymanga.CopyManga","extensionId":6696312508930833206,"sourceName":"拷贝漫画","lang":"zh","code":90,"version":"1.6.90","nsfw":1,"sources":[{"id":"6696312508930833206","lang":"zh","name":"拷贝漫画","baseUrl":"https://www.copy5000.com"}],"apk":"tachiyomi-zh.copymanga-v1.6.90.apk","sha256":"8719b387842e101d02dd2b91602d52bf88078aa4f80d2d3d5ec38ac0e82008c5","size":496852,"signerSha256":"896d1ca35175c42baf61b1a157e4354df9568beed4ccc82a03762d1167005e79"}
+{"kind":"mihon_apk","id":"vomicmh","name":"Tachiyomi: VomicMHPlus","pkg":"eu.kanade.tachiyomi.extension.zh.vomicmh","className":"eu.kanade.tachiyomi.extension.zh.vomicmh.VomicMHPlus","extensionId":3001986353,"sourceName":"vomic漫+","lang":"zh","code":5,"version":"1.6.5","nsfw":0,"sources":[{"id":"3001986353","lang":"zh","name":"vomic漫+","baseUrl":"https://vomicmh.com/"}],"apk":"tachiyomi-zh.vomicmh-v1.6.5.apk","sha256":"4a7c7ff222237cf9994fd370c323310913b60fb5668c782efc05e48f43d7fa5e","size":390356,"signerSha256":"896d1ca35175c42baf61b1a157e4354df9568beed4ccc82a03762d1167005e79"}
+{"kind":"mihon_apk","id":"baozimanhuaplus","name":"Tachiyomi: BaoziManhuaPlus","pkg":"eu.kanade.tachiyomi.extension.zh.baozimanhuaplus","className":"eu.kanade.tachiyomi.extension.zh.baozimanhuaplus.BaoziManhuaPlus","extensionId":4654438345013653772,"sourceName":"包子漫画Plus","lang":"zh","code":9,"version":"1.6.9","nsfw":0,"sources":[{"id":"4654438345013653772","lang":"zh","name":"包子漫画Plus","baseUrl":"https://tw.webmota.com/"}],"apk":"tachiyomi-zh.baozimanhuaplus-v1.6.9.apk","sha256":"7268c54db273c94261cfbfb419009d0eb7aca620f2ed030c975927a5e3204e76","size":435559,"signerSha256":"896d1ca35175c42baf61b1a157e4354df9568beed4ccc82a03762d1167005e79"}
+{"kind":"mihon_apk","id":"hipmh","name":"Tachiyomi: HipManga","pkg":"eu.kanade.tachiyomi.extension.zh.hipmh","className":"eu.kanade.tachiyomi.extension.zh.hipmh.HipManga","extensionId":10879178251255350,"sourceName":"嬉皮漫畫","lang":"zh","code":3,"version":"1.6.3","nsfw":1,"sources":[{"id":"10879178251255350","lang":"zh","name":"嬉皮漫畫","baseUrl":"https://m.hipmh.com"}],"apk":"tachiyomi-zh.hipmh-v1.6.3.apk","sha256":"191c8564564cd98fe1b6d203e8d890d852169ba44d48037bf92c219f82666834","size":361684,"signerSha256":"896d1ca35175c42baf61b1a157e4354df9568beed4ccc82a03762d1167005e79"}
+{"kind":"builtin","id":"builtin:douyin","name":"抖音下载","description":"输入主页链接，自动筛选、下载并写入本地书架。","category":"DOWNLOAD"}
+{"kind":"builtin","id":"builtin:wenku8","name":"轻小说文库","description":"检索书名或作者，查看封面、简介与目录；正文在 Wenku8 官方页面阅读。","category":"NOVEL"}
+{"kind":"builtin","id":"builtin:tencent_comic","name":"腾讯动漫","description":"搜索作品/作者，查看公开封面、简介与目录；免费公开章节原生图片阅读。","category":"COMIC"}
+{"kind":"builtin","id":"builtin:dongman","name":"咚漫漫画","description":"搜索官方作品、查看简介与目录，公开免费章节原生图片阅读。","category":"COMIC"}
+{"kind":"builtin","id":"builtin:bilibili_manga","name":"哔哩哔哩漫画","description":"原生搜索作品、查看详情与公开目录、阅读公开免费章节。","category":"COMIC"}
+{"kind":"builtin","id":"builtin:iqiyi_comic","name":"爱奇艺漫画","description":"原生搜索作品、查看详情与章节并在应用内阅读免费章节图片。","category":"COMIC"}
+{"kind":"builtin","id":"builtin:kuaikan","name":"快看漫画","description":"搜索作品、查看公开封面、简介与目录；公开免费章节原生图片阅读。","category":"COMIC"}
+{"kind":"builtin","id":"builtin:zhiyin_manke","name":"知音漫客","description":"搜索作品/作者、查看公开封面、简介与目录；免费章节原生图片阅读。","category":"COMIC"}
+{"kind":"builtin","id":"builtin:sa_manga","name":"飒漫画","description":"搜索/推荐作品、查看公开封面、简介与目录；公开章节原生图片阅读。","category":"COMIC"}
+{"kind":"builtin","id":"builtin:ddys","name":"低调影视","description":"官方站点访客验证/登录后原生搜索、详情、选集与播放。","category":"VIDEO"}
+{"kind":"builtin","id":"builtin:fanqie","name":"番茄小说","description":"检索番茄小说、听书、短剧、漫剧与漫画；匿名公开内容原生阅读/播放。","category":"NOVEL"}
+{"kind":"builtin","id":"builtin:shuqi","name":"书旗小说","description":"搜索书名或作者、查看封面、简介与目录，公开免费章节原生阅读。","category":"NOVEL"}
+{"kind":"builtin","id":"builtin:rawkuma","name":"Rawkuma","description":"搜索、浏览公开作品详情与目录；匿名公开章节原生图片阅读。","category":"COMIC"}
+{"kind":"builtin","id":"builtin:copymanga_host","name":"拷贝漫画（Mihon 宿主）","description":"从签名仓库验证更新或手动导入 CopyManga 的 Mihon 扩展 APK，经校验后在内存中加载。","category":"COMIC"}
+{"kind":"builtin","id":"builtin:komiic","name":"Komiic","description":"搜索、浏览匿名公开作品详情与目录；常规站点公开章节原生图片阅读。","category":"COMIC"}
+{"kind":"builtin","id":"builtin:legado_community","name":"Legado 社区书源","description":"导入 Legado JSON 社区书源，使用隔离 JS 规则引擎执行，仅访问书源自身主机。","category":"OTHER"}
+{"kind":"builtin","id":"builtin:wasm_plugins","name":"WASM 插件宿主","description":"在隔离解释沙箱中导入并管理第三方 WASM ZIP 书源插件。","category":"OTHER"}
