@@ -36,6 +36,7 @@ vbz 应用的插件仓库与插件源码。仓库索引入口为 `index.jsonl`�
 | `plugins/shuqi/` | `shuqi` | 书旗小说 |
 | `plugins/rawkuma/` | `rawkuma` | RawKuma |
 | `plugins/komiic/` | `komiic` | Komiic |
+| `plugins/pixivic/` | `pixivic` | 虾萌 ShareMoe（m.pixivic.com） |
 | `plugins/copymanga_host/` | `copymanga_host` | 受限 Mihon API 1.6 宿主与 CopyManga 接入、签名仓库客户端 |
 | `plugins/legado_community/` | `legado_community` | Legado 社区书源（JSON 导入 + 独立 JS 规则引擎） |
 | `plugins/wasm_plugins/` | `wasm_plugins` | WASM ZIP 书源插件（独立 WASM 运行时） |

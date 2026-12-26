@@ -1,0 +1,134 @@
+{
+  "message": "获取排行成功",
+  "data": [
+    {
+      "id": 990000001,
+      "artistId": 59688623,
+      "title": "ファムファム",
+      "type": "illust",
+      "caption": "",
+      "artistPreView": {
+        "id": 59688623,
+        "name": "Ameもちᵕ̈*🍭",
+        "account": "ame929",
+        "avatar": "https://i.pximg.net/user-profile/img/2022/07/10/14/58/10/23002643_2ea7d542f9fce163e4d52b4c37646bc9_170.jpg"
+      },
+      "tags": [
+        {
+          "name": "ファム・スール",
+          "translatedName": "梵·醺儿",
+          "id": 3203733935
+        },
+        {
+          "name": "ファムFA",
+          "translatedName": "",
+          "id": 3193338805
+        }
+      ],
+      "imageUrls": [
+        {
+          "squareMedium": "https://i.pximg.net/c/540x540_10_webp/img-master/img/2026/12/23/00/01/08/153568664_p0_square1200.jpg",
+          "medium": "https://i.pximg.net/c/540x540_70/img-master/img/2026/12/23/00/01/08/153568664_p0_master1200.jpg",
+          "large": "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/12/23/00/01/08/153568664_p0_master1200.jpg",
+          "original": "https://i.pximg.net/img-original/img/2026/12/23/00/01/08/153568664_p0.jpg"
+        }
+      ],
+      "tools": [],
+      "createDate": "2026-12-22",
+      "pageCount": 1,
+      "width": 1497,
+      "height": 1199,
+      "sanityLevel": 2,
+      "restrict": 0,
+      "totalView": 6659,
+      "totalBookmarks": 2001,
+      "xrestrict": 1
+    },
+    {
+      "id": 990000002,
+      "artistId": 59688623,
+      "title": "ファムファム",
+      "type": "illust",
+      "caption": "",
+      "artistPreView": {
+        "id": 59688623,
+        "name": "Ameもちᵕ̈*🍭",
+        "account": "ame929",
+        "avatar": "https://i.pximg.net/user-profile/img/2022/07/10/14/58/10/23002643_2ea7d542f9fce163e4d52b4c37646bc9_170.jpg"
+      },
+      "tags": [
+        {
+          "name": "ファム・スール",
+          "translatedName": "梵·醺儿",
+          "id": 3203733935
+        },
+        {
+          "name": "ファムFA",
+          "translatedName": "",
+          "id": 3193338805
+        }
+      ],
+      "imageUrls": [
+        {
+          "squareMedium": "https://i.pximg.net/c/540x540_10_webp/img-master/img/2026/12/23/00/01/08/153568664_p0_square1200.jpg",
+          "medium": "https://i.pximg.net/c/540x540_70/img-master/img/2026/12/23/00/01/08/153568664_p0_master1200.jpg",
+          "large": "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/12/23/00/01/08/153568664_p0_master1200.jpg",
+          "original": "https://i.pximg.net/img-original/img/2026/12/23/00/01/08/153568664_p0.jpg"
+        }
+      ],
+      "tools": [],
+      "createDate": "2026-12-22",
+      "pageCount": 1,
+      "width": 1497,
+      "height": 1199,
+      "sanityLevel": 7,
+      "restrict": 0,
+      "totalView": 6659,
+      "totalBookmarks": 2001,
+      "xrestrict": 0
+    },
+    {
+      "id": 990000003,
+      "artistId": 59688623,
+      "title": "ファムファム",
+      "type": "illust",
+      "caption": "",
+      "artistPreView": {
+        "id": 59688623,
+        "name": "Ameもちᵕ̈*🍭",
+        "account": "ame929",
+        "avatar": "https://i.pximg.net/user-profile/img/2022/07/10/14/58/10/23002643_2ea7d542f9fce163e4d52b4c37646bc9_170.jpg"
+      },
+      "tags": [
+        {
+          "name": "ファム・スール",
+          "translatedName": "梵·醺儿",
+          "id": 3203733935
+        },
+        {
+          "name": "ファムFA",
+          "translatedName": "",
+          "id": 3193338805
+        }
+      ],
+      "imageUrls": [
+        {
+          "squareMedium": "https://i.pximg.net/c/540x540_10_webp/img-master/img/2026/12/23/00/01/08/153568664_p0_square1200.jpg",
+          "medium": "https://i.pximg.net/c/540x540_70/img-master/img/2026/12/23/00/01/08/153568664_p0_master1200.jpg",
+          "large": "https://i.pximg.net/c/600x1200_90_webp/img-master/img/2026/12/23/00/01/08/153568664_p0_master1200.jpg",
+          "original": "https://i.pximg.net/img-original/img/2026/12/23/00/01/08/153568664_p0.jpg"
+        }
+      ],
+      "tools": [],
+      "createDate": "2026-12-22",
+      "pageCount": 1,
+      "width": 1497,
+      "height": 1199,
+      "sanityLevel": 2,
+      "restrict": 0,
+      "totalView": 6659,
+      "totalBookmarks": 2001,
+      "xrestrict": 0
+    }
+  ]
+}
