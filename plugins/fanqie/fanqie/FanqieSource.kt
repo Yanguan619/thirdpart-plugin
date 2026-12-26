@@ -1,5 +1,6 @@
 package com.dsh.vbz.plugin.fanqie
 
+import com.dsh.vbz.plugin.fanqie.native.FanqieNativeApi
 import com.dsh.vbz.source.api.ChapterRef
 import com.dsh.vbz.source.api.ChapterSource
 import com.dsh.vbz.source.api.ChapterSummary
@@ -21,15 +22,19 @@ import com.dsh.vbz.source.api.WebEntrySource
 import com.dsh.vbz.source.api.WorkDetail
 import com.dsh.vbz.source.api.WorkRef
 import com.dsh.vbz.source.api.WorkSummary
+import kotlinx.coroutines.CancellationException
 
 /**
  * 番茄小说的统一来源适配器。
  *
- * 只复用现有匿名公开 H5 客户端；锁定/付费/需要验证的章节仍由 WebEntry 转到
- * 应用内官方网页。正文只在内存中交给通用阅读页，不写缓存或书架。
+ * 搜索/详情/目录优先走番茄官方匿名 App 接口（设备端公开签名，不携带登录态），
+ * 匿名即可返回公开书籍，避免 H5 检索接口的人机滑块；失败时回退匿名 H5 客户端。
+ * 正文仍只读取官方公开页面，字体混淆/锁定/付费章节由 WebEntry 转到应用内官方网页；
+ * 正文只在内存中交给通用阅读页，不写缓存或书架。
  */
 class FanqieSource(
-    private val client: FanqieClient = FanqieClient()
+    private val client: FanqieClient = FanqieClient(),
+    private val nativeApi: FanqieNativeApi = FanqieNativeApi()
 ) : SearchSource, DetailSource, ChapterSource, TextContentSource, WebEntrySource {
     override val metadata: SourceMetadata = SourceMetadata(
         id = ID,
@@ -49,6 +54,34 @@ class FanqieSource(
         query: String,
         cursor: SourceCursor?
     ): SourcePage<WorkSummary> {
+        val keyword = query.trim()
+        if (keyword.isNotEmpty()) {
+            val offset = cursor?.value ?: "0"
+            val native = try {
+                nativeApi.search(keyword, NATIVE_SEARCH_TAB, offset)
+            } catch (e: CancellationException) {
+                throw e
+            } catch (_: Exception) {
+                null
+            }
+            if (native != null) {
+                return SourcePage(
+                    items = native.items.map { item ->
+                        WorkSummary(
+                            ref = WorkRef(ID, item.id),
+                            title = item.title,
+                            mediaKind = MediaKind.TEXT,
+                            author = item.author.takeIf { it.isNotBlank() },
+                            coverUrl = item.coverUrl,
+                            description = item.intro.takeIf { it.isNotBlank() },
+                            status = item.status.takeIf { it.isNotBlank() },
+                            tags = item.tags
+                        )
+                    },
+                    nextCursor = native.nextOffset?.let(::SourceCursor)
+                )
+            }
+        }
         val results = client.search(query).valueOrThrow("搜索失败，请稍后重试")
         return SourcePage(
             items = results.map { item ->
@@ -71,6 +104,25 @@ class FanqieSource(
 
     override suspend fun workDetail(ref: WorkRef): WorkDetail {
         requireSourceRef(ref)
+        val native = try {
+            nativeApi.detail(ref.remoteId, NATIVE_DETAIL_CHANNEL)
+        } catch (e: CancellationException) {
+            throw e
+        } catch (_: Exception) {
+            null
+        }
+        if (native != null) {
+            return WorkDetail(
+                ref = ref,
+                title = native.title,
+                mediaKind = MediaKind.TEXT,
+                author = native.author.takeIf { it.isNotBlank() },
+                coverUrl = native.coverUrl,
+                description = native.intro,
+                status = native.status.takeIf { it.isNotBlank() },
+                tags = native.tags
+            )
+        }
         val detail = client.bookDetail(ref.remoteId).valueOrThrow("作品详情加载失败，请稍后重试")
         return WorkDetail(
             ref = ref,
@@ -89,6 +141,26 @@ class FanqieSource(
         cursor: SourceCursor?
     ): SourcePage<ChapterSummary> {
         requireSourceRef(ref)
+        val native = try {
+            nativeApi.chapters(ref.remoteId)
+        } catch (e: CancellationException) {
+            throw e
+        } catch (_: Exception) {
+            null
+        }
+        if (!native.isNullOrEmpty()) {
+            return SourcePage(
+                items = native.mapIndexed { index, chapter ->
+                    ChapterSummary(
+                        ref = ref.chapterRef(chapter.id),
+                        title = chapter.title,
+                        index = index,
+                        locked = chapter.locked,
+                        lockReason = chapter.lockReason
+                    )
+                }
+            )
+        }
         val volumes = client.chapters(ref.remoteId).valueOrThrow("目录加载失败，请稍后重试")
         var index = 0
         val chapters = volumes.flatMap { volume ->
@@ -184,5 +256,8 @@ class FanqieSource(
     companion object {
         const val ID = "fanqie"
         private const val HOST = "fanqienovel.com"
+        // 官方 App 搜索 tab_type=3 为书籍；详情走 legacy 书籍接口（非 audio/短剧分支）。
+        private const val NATIVE_SEARCH_TAB = "3"
+        private const val NATIVE_DETAIL_CHANNEL = "novel"
     }
 }

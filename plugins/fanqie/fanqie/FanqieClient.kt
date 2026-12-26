@@ -380,7 +380,7 @@ class FanqieClient(
         ) {
             return FanqieFetchResult.Failure(
                 FanqieFailureReason.CAPTCHA_REQUIRED,
-                "番茄小说要求先完成人机验证（滑块），VBZ 不绕过验证。请在应用内官方网页自行完成验证后继续。",
+                "番茄小说要求先完成人机验证（滑块），VBZ 不绕过验证。请在应用内官方网页自行完成验证并继续。",
                 fallback
             )
         }
